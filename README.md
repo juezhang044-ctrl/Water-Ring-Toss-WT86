@@ -1,5 +1,7 @@
 # WT-86 — Water Ring Toss
 
+![WT-86 Water Ring Toss](cover.png)
+
 **A little piece of childhood, rebuilt for the digital world.**
 
 [🎮 Play Now](https://juezhang044-ctrl.github.io/Water-Ring-Toss-WT86/)
